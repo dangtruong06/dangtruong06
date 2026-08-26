@@ -6,7 +6,7 @@
 </div>
 
 ## About Me
-Hi, I'm Tony! I'm a software engineering student with a focus on backend development, cloud, and systems. I am currently working with backend frameworks like Django and Flask to build REST APIs, learn real application production patterns, and gain experience through them. I'm interested in expanding towards cloud infrastructure and DevOps like AWS, Docker, CI/CD, and Linux fundamentals.
+Hi, I'm Tony! I'm a software engineering student with a focus on backend development, cloud, and systems. I am currently working with backend frameworks like <ins>**Django**</ins> and <ins>**Flask**</ins> to build <ins>**REST APIs**</ins>, learn real application production patterns, and gain experience through them. I'm interested in expanding towards <ins>**cloud infrastructure**</ins> and <ins>**DevOps** with **AWS, Docker, CI/CD, and Linux**</ins>.
 <br/>
 
 ## Technologies & Frameworks
