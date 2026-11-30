@@ -6,8 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&pause=1000&color=B22222&center=true&vCenter=true&width=520&lines=Welcome+to+my+GitHub+page%21;Exploring+Backend+Engineering;Building+Systems+and+Applications" alt="Typing SVG" />
 </a>
 
-</div>
-
 ## About Me
 
 Hi, I'm Tony! I'm a **Software Engineering student at UC Irvine** interested in backend engineering, systems, and infrastructure. 
@@ -62,17 +60,3 @@ I wanted to make this process easier by building an application that brings degr
 - AWS and cloud infrastructure
 - System design and scalable backend services
 
----
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-<a href="https://tony-dang-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-B22222?style=for-the-badge&logo=vercel&logoColor=white" />
-</a>
-<a href="https://github.com/dangtruong06">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</div>
