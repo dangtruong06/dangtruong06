@@ -1,16 +1,18 @@
  <div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0000,50:8B0000,100:FF0000&height=180&section=header&text=Tony%20Dang&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%"/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,50:1E293B,100:38BDF8&height=160&section=header&text=Tony%20Dang&fontSize=44&fontColor=FFFFFF&animation=fadeIn&desc=Software%20Engineering%20@%20UC%20Irvine&descSize=16&descAlignY=72&fontAlignY=45" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&pause=1000&color=B22222&center=true&vCenter=true&width=520&lines=Welcome+to+my+GitHub+page%21;Exploring+Backend+Engineering;Building+Systems+and+Applications" alt="Typing SVG" />
-</a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Tony+Dang;Building+Full-Stack+Applications;Designing+APIs+%26+Backend+Systems" alt="Typing SVG" />
+  </a>
+</div>
 
 ## About Me
 
 I'm a Software Engineering student at UC Irvine who builds full-stack web apps and backend services that solve everyday problems. I focus on turning ideas into reliable, production-ready, and maintanable software. I care about clean architecture, automated testing, and building systems that stay simple, secure, and easy to scale.
 
-I'm constantly learning and implementing better design patterns, exploring cloud infrastructure, and shipping real software.
+I'm constantly implementing better design patterns, exploring cloud infrastructure, and building production-minded software.
 
 ---
 
@@ -56,12 +58,12 @@ I'm constantly learning and implementing better design patterns, exploring cloud
 
 ---
 
-### Beyond the Code
-- Badminton & table tennis
-- Weightlifting & home cooking
-- PC hardware tinkering & gaming (League, TFT, Valorant)
-
+### Things I Enjoy
+- PC hardware tinkering and building
+- Car engineering and modification
+- Racket sports (badminton | ping pong | pickleball)
+  
 ---
 
-### Connect
-[LinkedIn](https://linkedin.com/in/your-handle) · [Email](mailto:your-email@example.com)
+### Contact me!
+[in/tony-dang11/](https://www.linkedin.com/in/tony-dang11/) · [dangtt066@gmail.com](mailto:dangtt066@gmail.com)
