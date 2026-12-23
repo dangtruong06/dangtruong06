@@ -65,5 +65,5 @@ I'm constantly implementing better design patterns, exploring cloud infrastructu
   
 ---
 
-### Contact me!
+### Contact me
 [in/tony-dang11/](https://www.linkedin.com/in/tony-dang11/) · [dangtt066@gmail.com](mailto:dangtt066@gmail.com)
