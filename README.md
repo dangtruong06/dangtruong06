@@ -37,22 +37,22 @@ I'm constantly implementing better design patterns, exploring cloud infrastructu
 
 ### Featured Projects
 
-### UCI Degree Graph
+### [UCI Degree Graph](https://github.com/tonydang01/uci-degree-graph)
 > _FastAPI, React, TypeScript, PostgreSQL_
 - Full-stack web app that consumes the Anteater API to map UCI major requirements and course prerequisites as interactive graphs.
 - Eliminates tab-juggling during course registration by helping students visually trace which courses they're eligible to take based on completed prerequisites.
 
-### Budgett
+### [Budgett](https://github.com/tonydang01/Budgett)
 > _Flask, React, PostgreSQL, Docker Compose, Nginx, GitHub Actions_
 - Containerized full-stack expense tracker featuring JWT authentication, REST APIs, and a production-ready Nginx + Gunicorn stack.
 - Backed by 25+ automated pytest unit tests and an automated GitHub Actions CI/CD pipeline.
 
-### Posture Tracker
+### [Posture Tracker](https://github.com/tonydang01/Posture-Check)
 > _Python, Django, PostgreSQL, OpenCV, MediaPipe, PySide6_
 - Real-time computer vision desktop app that monitors posture via webcam pose detection and syncs session data through a Django REST API.
 - Implemented Google OAuth2/OIDC authentication for user sessions and persistent tracking.
 
-### Caching Proxy & Broadcast Server
+### [Caching Proxy](https://github.com/tonydang01/Caching-Proxy)
 > _Python, TCP, HTTP, Sockets_
 - Built from scratch using raw Python sockets to handle concurrent client-server connections, message broadcasting, and HTTP response caching without framework abstractions.
 ---
