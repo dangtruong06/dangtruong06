@@ -1,62 +1,69 @@
- <div align="center">
+ <div align="left">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0000,50:8B0000,100:FF0000&height=180&section=header&text=Tony%20Dang&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45" width="100%"/>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,50:1E293B,100:38BDF8&height=160&section=header&text=Tony%20Dang&fontSize=44&fontColor=FFFFFF&animation=fadeIn&desc=Software%20Engineering%20@%20UC%20Irvine&descSize=16&descAlignY=72&fontAlignY=45" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&pause=1000&color=B22222&center=true&vCenter=true&width=520&lines=Welcome+to+my+GitHub+page%21;Exploring+Backend+Engineering;Building+Systems+and+Applications" alt="Typing SVG" />
-</a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=38BDF8&center=true&vCenter=true&width=560&lines=Hi%2C+I%27m+Tony+Dang;Building+Full-Stack+Applications;Designing+APIs+%26+Backend+Systems" alt="Typing SVG" />
+  </a>
+</div>
 
 ## About Me
 
-Hi, I'm Tony! I'm a **Software Engineering student at UC Irvine** interested in backend engineering, systems, and infrastructure. 
+I'm a Software Engineering student at UC Irvine who builds full-stack web apps and backend services that solve everyday problems. I focus on turning ideas into reliable, production-ready, and maintanable software. I care about clean architecture, automated testing, and building systems that stay simple, secure, and easy to scale.
 
-My interest in software engineering grew when building full-stack applications like **Budgett** and my **Posture Tracking Application**, where I explored how frontend interfaces, backend services/APIs, databases, and authentication work together to make a full working application.
-
-As I continued building, I became interested in what happens behind the applications themselves. I wanted to learn how low level networking works and how information moves through the internet to better my understanding at backend development. This led me to explore computer networking through building projects like a **Caching Proxy** and **Broadcast Server** using raw python sockets that usually gets abstracted by backend frameworks.
-
-Currently, I'm building **UCI Degree Graph**, a full-stack application that uses a FastAPI backend, React frontend, and the Anteater API to retrieve UCI degree information and transform course requirements into interactive prerequisite graphs.
+I'm constantly implementing better design patterns, exploring cloud infrastructure, and building production-minded software.
 
 ---
 
-## Current Project — [**UCI Degree Graph**](https://github.com/dangtruong06/uci-degree-graph) — FastAPI · React · TypeScript 
-<sub>_UCI degree requirements as interactive prerequisite graphs using the Anteater API_</sub>
+### Tech Stack
+- **Languages:**
+  
+  [![My Skills](https://skillicons.dev/icons?i=python,cpp,js,html,css)](https://skillicons.dev)
+ 
+- **Stack & Frameworks:**
 
-Registering for courses at UCI can be surprisingly complicated. Between checking major requirements, researching future courses, tracking prerequisites, and navigating multiple university resources, planning out a degree often means juggling numerous browser tabs.
+  [![My Skills](https://skillicons.dev/icons?i=fastapi,flask,react,sqlalchemy)](https://skillicons.dev)
+  
+- **Infrastructure & Tools:** 
 
-I wanted to make this process easier by building an application that brings degree requirements and course prerequisites together in one place. UCI Degree Graph retrieves degree information through the Anteater API and visualizes course requirements as interactive graphs, helping students understand which courses they can take based on their completed prerequisites.
+  [![My Skills](https://skillicons.dev/icons?i=docker,github,git,linux,postman)](https://skillicons.dev)
 
+- **Databases:** 
 
-
-## Other Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| [**Budgett**](https://github.com/dangtruong06/Budgett) | Full-stack expense tracker with authentication, expense management, and containerized services. | Flask · React · PostgreSQL · Docker |
-| [**Posture Tracker**](https://github.com/dangtruong06/Posture-Check) | Computer vision application that uses webcam-based pose detection to monitor posture. | Python · Django · OpenCV · MediaPipe |
-| [**Caching Proxy**](https://github.com/dangtruong06/Caching-Proxy) | Socket-based caching proxy exploring HTTP communication, TCP connections, and caching. | Python · TCP · Sockets |
-| [**Broadcast Server**](https://github.com/dangtruong06/broadcast-server) | Networking project exploring client-server communication and message broadcasting. | Python · Networking · Sockets |
-
----
-
-## Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript,git,github,linux,docker,aws&theme=dark" />
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=fastapi,flask,django,react,postgres,mongodb,sqlite,postman&theme=dark" />
-
-</div>
+  [![My Skills](https://skillicons.dev/icons?i=postgresql,mongodb)](https://skillicons.dev)
 
 ---
 
-## Currently Exploring
+### Featured Projects
 
-- Backend architecture and API design
-- Computer networking and distributed systems
-- Docker and containerized application deployment
-- AWS and cloud infrastructure
-- System design and scalable backend services
+**UCI Degree Graph**  
+`FastAPI` · `React` · `TypeScript` · `PostgreSQL`
+- Full-stack web app that consumes the Anteater API to map UCI major requirements and course prerequisites as interactive graphs.
+- Eliminates tab-juggling during course registration by helping students visually trace which courses they're eligible to take based on completed prerequisites.
 
+**Budgett**  
+`Flask` · `React` · `PostgreSQL` · `Docker Compose` · `Nginx` · `GitHub Actions`
+- Containerized full-stack expense tracker featuring JWT authentication, REST APIs, and a production-ready Nginx + Gunicorn stack.
+- Backed by 25+ automated pytest unit tests and an automated GitHub Actions CI/CD pipeline.
+
+**Posture Tracker**  
+`Python` · `Django` · `PostgreSQL` · `OpenCV` · `MediaPipe` · `PySide6`
+- Real-time computer vision desktop app that monitors posture via webcam pose detection and syncs session data through a Django REST API.
+- Implemented Google OAuth2/OIDC authentication for user sessions and persistent tracking.
+
+**Caching Proxy & Broadcast Server**  
+`Python` · `TCP` · `HTTP` · `Sockets`
+- Built from scratch using raw Python sockets to handle concurrent client-server connections, message broadcasting, and HTTP response caching without framework abstractions.
+
+---
+
+### Things I Enjoy
+- PC hardware tinkering and building
+- Car engineering and modification
+- Racket sports (badminton | ping pong | pickleball)
+  
+---
+
+### Contact me
+[in/tony-dang11/](https://www.linkedin.com/in/tony-dang11/) · [dangtt066@gmail.com](mailto:dangtt066@gmail.com)
