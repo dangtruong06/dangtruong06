@@ -23,11 +23,11 @@ I'm constantly learning and implementing better design patterns, exploring cloud
 
   [![My Skills](https://skillicons.dev/icons?i=fastapi,flask,react,sqlalchemy)](https://skillicons.dev)
   
-- **Infrastructure & Tools:** Docker, Docker Compose, GitHub Actions, Linux, Git
+- **Infrastructure & Tools:** 
 
   [![My Skills](https://skillicons.dev/icons?i=docker,github,git,linux,postman)](https://skillicons.dev)
 
-- **Databases:** PostgreSQL, MongoDB
+- **Databases:** 
 
   [![My Skills](https://skillicons.dev/icons?i=postgresql,mongodb)](https://skillicons.dev)
 
